@@ -23,4 +23,4 @@
 
 ## HORARIOS
 
-- [Ingeniería Informática](https://etsiit.ugr.es/pages/calendario_academico/horarioscurso20192020/horariosgitt1920)
+- [Ingeniería de Telecomunicación](https://etsiit.ugr.es/pages/calendario_academico/horarioscurso20192020/horariosgitt1920)
