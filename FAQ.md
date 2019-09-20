@@ -2,7 +2,7 @@ Aquí listamos una serie de cuestiones resueltas que creemos que serán útiles 
 
 ## Excepciones y limitaciones a la hora de subir contenido.
 
-Desde la organización, hemos decidido no permitir la subida de **binarios**, tales como PDF o ejecutables, para reducir el tamaño del repositorio. 
+Desde la organización, hemos decidido no permitir la subida de **binarios**, tales como PDF o ejecutables, para reducir el tamaño del repositorio.
 
 También queremos incentivar el uso de **Markdown**, ya que permite ser leído directamente desde GitHub, posee una sintaxis más sencilla que, por ejemplo, LaTeX, y se ha elaborado una [**guía de estilo**](https://github.com/DEIIT/Ingenieria-Telecomunicacion/wiki/Gu%C3%ADa-de-estilo-general) para apuntes.
 
@@ -17,7 +17,7 @@ Estamos considerando habilitar una plataforma para la subida de apuntes en PDF e
 
 
 
-Se ha creado también un archivo [**.gitignore**](https://github.com/DEIIT/Ingenieria-Telecomunicacion/blob/master/.gitignore), en el que se especifican extensiones de archivos que no se subirán, tales como objetos, logs, etc. Si tienes alguna sugerencia, ¡no dudes en hacer una **Pull Request** y contribuir! 
+Se ha creado también un archivo [**.gitignore**](https://github.com/DEIIT/Ingenieria-Telecomunicacion/blob/master/.gitignore), en el que se especifican extensiones de archivos que no se subirán, tales como objetos, logs, etc. Si tienes alguna sugerencia, ¡no dudes en hacer una **Pull Request** y contribuir!
 
 ### ¿Quiénes forman parte de los organizadores?
 

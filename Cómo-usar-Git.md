@@ -1,4 +1,4 @@
-Para una guía muy general puedes consultar [esta página](http://rogerdudler.github.io/git-guide/).
+TelecomunicacionPara una guía muy general puedes consultar [esta página](http://rogerdudler.github.io/git-guide/).
 
 # GIT != GITHUB
 
@@ -91,7 +91,7 @@ Para poder identificar y controlar más fácilmente los cambios que vas a realiz
 Las ramas se administran con dos órdenes: `checkout` y `branch`.
 
 `checkout` te permite crear ramas y moverte por las ramas de tu repositorio.
-- `git checkout -b nombre-rama`→ Crea una rama con ese nombre. Ponle un nombre que describa bien qué se va a trabajar en ella y usa los [códigos de asignaturas](https://github.com/DEIIT/Ingenieria-Informatica/wiki/C%C3%B3digos-de-asignaturas) para referirte a ellas.
+- `git checkout -b nombre-rama`→ Crea una rama con ese nombre. Ponle un nombre que describa bien qué se va a trabajar en ella y usa los [códigos de asignaturas](https://github.com/DEIIT/Ingenieria-Telecomunicacion/wiki/C%C3%B3digos-de-asignaturas) para referirte a ellas.
   - `git checkout -b FP-temario`
   - `git checkout -b CA-maxima`
 - `git checkout nombre-rama` → Cambia a la rama de ese nombre.
